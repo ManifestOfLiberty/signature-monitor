@@ -1,0 +1,20 @@
+[0x02DF23BC]
+name = "GetPipeClient"
+rva = "0x8691A0"
+sig = "85 D2 74 ?? 44 0F B7 CA 44 3B 49 60"
+
+[0x0F926D0A]
+name = "PchMsgNameFromEMsg"
+rva = "0xCDDBF0"
+sig = "48 89 5C 24 08 57 48 83 EC 20 8B D9 E8 ?? ?? ?? ??"
+
+[0x68211B4D]
+name = "SendCallbackToPipe"
+rva = "0x8A9990"
+sig = "48 89 5C 24 08 57 48 83 EC 20 41 8B D9 41 8B F8"
+
+[0x82428E37]
+name = "BBuildAndAsyncSendFrame"
+rva = "0xCFBD00"
+sig = "48 8B C4 55 48 8D 68 A1 48 81 EC C0 00 00 00 48 89 70 18"
+

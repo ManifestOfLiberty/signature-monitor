@@ -1,0 +1,31 @@
+name: Validate Monitor TOMLs
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON and TOML files
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, tomllib, sys
+          root = pathlib.Path(".")
+          idx = json.loads((root / "index.json").read_text())
+          assert "entries" in idx
+          errors = 0
+          for p in list(root.glob("pattern/**/*.toml")) + list(root.glob("ipc/**/*.toml")) + list(root.glob("seeds/**/*.toml")):
+              try:
+                  tomllib.loads(p.read_text(encoding="utf-8"))
+              except Exception as e:
+                  print(f"INVALID {p}: {e}")
+                  errors += 1
+          if errors:
+              sys.exit(1)
+          print("All monitor TOMLs and index.json valid.")
+          PY
