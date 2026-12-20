@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": 1797512297,
+  "updated_at": 1797789435,
   "entries": [
+    {
+      "channel": "ipc",
+      "component": "steamclient",
+      "sha256": "39df488f4ce22a437be38435d1970ee0d37867d025c05ab1bd5ca7d383297a8a",
+      "entry_count": 2,
+      "source": "signature-monitor"
+    },
     {
       "channel": "ipc",
       "component": "steamclient",
@@ -14,6 +21,13 @@
       "component": "steamclient",
       "sha256": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
       "entry_count": 2,
+      "source": "signature-monitor"
+    },
+    {
+      "channel": "pattern",
+      "component": "steamclient",
+      "sha256": "39df488f4ce22a437be38435d1970ee0d37867d025c05ab1bd5ca7d383297a8a",
+      "entry_count": 25,
       "source": "signature-monitor"
     },
     {
@@ -28,6 +42,13 @@
       "component": "steamclient",
       "sha256": "ab7eded105e9c88bcd7a45fb34fc52a339ac99142725c53265ae98bf49f4d6b5",
       "entry_count": 26,
+      "source": "signature-monitor"
+    },
+    {
+      "channel": "pattern",
+      "component": "steamui",
+      "sha256": "aa0a76265f06910c5313f3eb01e96e73046344e594cdf8f3a15bbdd89cc8f92e",
+      "entry_count": 10,
       "source": "signature-monitor"
     },
     {
