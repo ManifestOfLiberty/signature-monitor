@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1798076990,
+  "updated_at": 1798318533,
   "entries": [
     {
       "channel": "ipc",
@@ -55,7 +55,7 @@
       "channel": "pattern",
       "component": "steamclient",
       "sha256": "2c97f0e7878f1ccfc3328b2188ce1256caac4f9f767be0f259612a9d6e928c33",
-      "entry_count": 25,
+      "entry_count": 26,
       "source": "signature-monitor"
     },
     {
@@ -69,14 +69,14 @@
       "channel": "pattern",
       "component": "steamclient",
       "sha256": "71b391fe9f3e2006cbc81a5c75eef3eb4186012deabfdb2c8b7e8d4850ecf640",
-      "entry_count": 4,
+      "entry_count": 5,
       "source": "signature-monitor"
     },
     {
       "channel": "pattern",
       "component": "steamclient",
       "sha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
-      "entry_count": 25,
+      "entry_count": 26,
       "source": "signature-monitor"
     },
     {
